@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indonesian Tourism — Pesona Budaya & Wisata Kerinci</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navigasi Utama -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand">
+        <span class="brand-badge">ID</span>
+        <div>
+          <span class="brand-title">Indonesian Tourism</span>
+          <span class="brand-sub">Sakti Alam Kerinci, Jambi</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#budaya" class="nav-link">Budaya Kerinci</a>
+        <a href="#wisata" class="nav-link">Tempat Wisata</a>
+        <a href="#hotel" class="nav-link">Daftar Hotel</a>
+        <a href="#transaksi" class="nav-link nav-cta">Transaksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Bagian 1: Beranda / Hero -->
+  <section id="beranda" class="hero">
+    <img src="images/hero-kerinci.jpg" alt="Gunung Kerinci dan Kebun Teh Kayu Aro di Jambi" class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="student-pill">
+        Tugas Mandiri &bull; Anggrillya Salwa Irawan (241011401975)
+      </div>
+      <h1>Indonesian Tourism:<br>Keindahan Alam &amp; Budaya Kerinci</h1>
+      <p>
+        Jelajahi pesona <strong>Sakti Alam Kerinci</strong> di Provinsi Jambi—dari megahnya puncak Gunung Kerinci,
+        kejernihan Danau Kaco, warisan tari dan upacara adat Kenduri Sko, hingga penginapan nyaman di Sungai Penuh.
+      </p>
+      <div class="hero-actions">
+        <a href="#budaya" class="btn btn-primary">Kenali Budaya Kerinci</a>
+        <a href="#transaksi" class="btn btn-outline">Pesan Paket Wisata</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ringkasan Cepat -->
+  <section class="highlights">
+    <div class="container highlights-grid">
+      <div class="highlight-item">
+        <span class="highlight-num">3.805 mdpl</span>
+        <span class="highlight-label">Puncak Gunung Kerinci, tertinggi di Sumatra</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-num">Kenduri Sko</span>
+        <span class="highlight-label">Upacara adat pusaka &amp; syukur panen</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-num">Aksara Incung</span>
+        <span class="highlight-label">Tulisan kuno warisan leluhur Kerinci</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-num">4+ Hotel</span>
+        <span class="highlight-label">Akomodasi strategis di Sungai Penuh</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian 2: Kebudayaan Kerinci -->
+  <section id="budaya" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Keistimewaan Etnik Jambi</span>
+        <h2>Kebudayaan Masyarakat Kerinci</h2>
+        <p>Mengenal lebih dekat tarian tradisional, upacara sakral, dan tradisi aksara kuno yang masih terjaga hingga kini.</p>
+      </div>
+
+      <div class="culture-grid">
+        <!-- Tarian -->
+        <article class="card">
+          <div class="card-media">
+            <img src="images/tari-rentak-kudo.jpg" alt="Tari Rentak Kudo khas Hamparan Rawang, Kerinci">
+            <span class="card-badge">Tarian Tradisional</span>
+          </div>
+          <div class="card-body">
+            <h3>Tari Rentak Kudo</h3>
+            <p class="card-meta">Asal: Hamparan Rawang, Kota Sungai Penuh</p>
+            <p>
+              Tarian khas suku Kerinci dengan gerakan kaki menghentak-hentak seperti langkah kuda yang dipadukan dengan jurus pencak silat.
+              Pertunjukannya diiringi gendang, gong, dan syair <em>Asuh</em> oleh seorang <em>Pengasiuh</em> sebagai ungkapan syukur atas hasil panen padi atau doa memohon hujan.
+            </p>
+          </div>
+        </article>
+
+        <!-- Upacara Adat -->
+        <article class="card">
+          <div class="card-media">
+            <img src="images/kenduri-sko.jpg" alt="Upacara Adat Kenduri Sko di depan Umoh Gedang Kerinci">
+            <span class="card-badge">Upacara Adat</span>
+          </div>
+          <div class="card-body">
+            <h3>Upacara Kenduri Sko</h3>
+            <p class="card-meta">Lokasi: Umoh Gedang, Dusun Baru Lempur &amp; Sungai Penuh</p>
+            <p>
+              Upacara adat sakral setiap 5–10 tahun sekali (atau tahunan di beberapa wilayah) untuk menurunkan dan membersihkan benda pusaka
+              dengan air limau (<em>Nurun Sko</em>), mengukuhkan pemangku adat (<em>Depati</em>, <em>Rio</em>, <em>Ninik Mamak</em>), serta menampilkan <strong>Tari Tauh / Betauh</strong>.
+            </p>
+          </div>
+        </article>
+
+        <!-- Tradisi Aksara -->
+        <article class="card card-accent">
+          <div class="card-body incung-box">
+            <span class="card-badge badge-gold">Tradisi &amp; Sastra Kuno</span>
+            <h3>Tradisi Aksara Incung</h3>
+            <p class="card-meta">Suhat Incoung &bull; Kelompok Aksara Rencong</p>
+            <p>
+              <strong>Aksara Incung</strong> adalah tulisan kuno turunan aksara Sumatera Kuno yang digunakan leluhur Kerinci untuk menulis hukum adat
+              (termasuk kitab tertua <em>Undang-Undang Tanjung Tanah</em>), prosa percintaan, sejarah migrasi, dan mantra pada media tanduk kerbau, bambu, serta kulit kayu.
+            </p>
+            <div class="incung-highlight">
+              <strong>Pelestarian Masa Kini:</strong>
+              <span>Huruf-huruf Aksara Incung kini diadaptasi menjadi motif utama pada karya seni <strong>Batik Incung</strong> khas Kerinci.</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian 3: Tempat Wisata Terbaik -->
+  <section id="wisata" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Destinasi Unggulan</span>
+        <h2>Tempat Wisata Terbaik di Kerinci</h2>
+        <p>Nikmati keindahan alam Taman Nasional Kerinci Seblat yang diakui sebagai Situs Warisan Dunia UNESCO.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter kategori wisata">
+        <button class="filter-btn active" data-filter="all">Semua Destinasi</button>
+        <button class="filter-btn" data-filter="gunung">Gunung &amp; Perkebunan</button>
+        <button class="filter-btn" data-filter="air">Danau &amp; Air Terjun</button>
+      </div>
+
+      <div class="wisata-grid" id="wisataGrid">
+        <!-- Wisata 1 -->
+        <article class="card wisata-card" data-category="gunung">
+          <div class="card-media">
+            <img src="images/hero-kerinci.jpg" alt="Gunung Kerinci dan Kebun Teh Kayu Aro">
+            <span class="card-badge">Gunung &amp; Perkebunan</span>
+          </div>
+          <div class="card-body">
+            <h3>Gunung Kerinci &amp; Kebun Teh Kayu Aro</h3>
+            <p class="card-meta">Ketinggian: 3.805 mdpl &bull; Kab. Kerinci, Jambi</p>
+            <p>
+              Gunung berapi tertinggi di Pulau Sumatra yang dikelilingi hamparan hijau Perkebunan Teh Kayu Aro yang sejuk di pagi hari.
+              Ideal untuk pendakian alam dan wisata fotografi matahari terbit.
+            </p>
+            <div class="card-footer">
+              <div>
+                <span class="price-label">Paket Jelajah</span>
+                <strong class="price-val">Rp 350.000<small>/orang</small></strong>
+              </div>
+              <button class="btn btn-sm btn-primary" data-pilih-wisata="350000">
+                Pesan Paket
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Wisata 2 -->
+        <article class="card wisata-card" data-category="air">
+          <div class="card-media">
+            <img src="images/danau-kaco.jpg" alt="Danau Kaco di Desa Lempur Kerinci">
+            <span class="card-badge">Danau Hutan Hujan</span>
+          </div>
+          <div class="card-body">
+            <h3>Danau Kaco</h3>
+            <p class="card-meta">Desa Lempur, Kec. Gunung Raya &bull; 1.289 mdpl</p>
+            <p>
+              Danau seluas ±90 m² di kawasan TNKS dengan air biru kehijauan yang sangat jernih dan mampu memantulkan cahaya terang saat bulan purnama.
+              Tiket masuk dasar mulai Rp 5.000 (trekking hutan 3–5 jam).
+            </p>
+            <div class="card-footer">
+              <div>
+                <span class="price-label">Paket Trekking</span>
+                <strong class="price-val">Rp 150.000<small>/orang</small></strong>
+              </div>
+              <button class="btn btn-sm btn-primary" data-pilih-wisata="150000">
+                Pesan Paket
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Wisata 3 -->
+        <article class="card wisata-card" data-category="air">
+          <div class="card-media">
+            <img src="images/telun-berasap.jpg" alt="Air Terjun Telun Berasap Kerinci">
+            <span class="card-badge">Air Terjun</span>
+          </div>
+          <div class="card-body">
+            <h3>Air Terjun Telun Berasap</h3>
+            <p class="card-meta">Desa Telun Berasap, Kec. Gunung Tujuh &bull; Tinggi ±50 m</p>
+            <p>
+              Berjarak sekitar 15 km dari Kebun Teh Kayu Aro, air terjun deras dari aliran Danau Gunung Tujuh ini menghasilkan kabut putih menyerupai asap dengan goa alami di balik tirai airnya.
+            </p>
+            <div class="card-footer">
+              <div>
+                <span class="price-label">Paket Wisata</span>
+                <strong class="price-val">Rp 100.000<small>/orang</small></strong>
+              </div>
+              <button class="btn btn-sm btn-primary" data-pilih-wisata="100000">
+                Pesan Paket
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian 4: Daftar Hotel Favorit -->
+  <section id="hotel" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Akomodasi Nyaman</span>
+        <h2>Daftar Hotel Favorit di Kerinci &amp; Sungai Penuh</h2>
+        <p>Pilihan penginapan terbaik dengan informasi alamat, fasilitas lengkap, dan tarif per malam.</p>
+      </div>
+
+      <div class="hotel-featured">
+        <img src="images/hotel-kerinci.jpg" alt="Ilustrasi suasana hotel modern di Sungai Penuh Kerinci">
+        <div class="hotel-featured-text">
+          <span class="card-badge badge-gold">Rekomendasi Utama</span>
+          <h3>Menginap Nyaman Dekat Pusat Kota &amp; Taman Nasional</h3>
+          <p>
+            Kota Sungai Penuh merupakan gerbang utama wisata Kabupaten Kerinci yang berjarak sekitar 8–9 km dari Bandara Depati Parbo.
+            Seluruh penginapan di bawah ini siap mendukung perjalanan wisata Anda ke Danau Kaco, Kayu Aro, dan Gunung Kerinci.
+          </p>
+        </div>
+      </div>
+
+      <div class="hotel-grid">
+        <!-- Hotel 1 -->
+        <article class="hotel-card">
+          <div class="hotel-top">
+            <div>
+              <h3>Grand Kerinci Hotel</h3>
+              <span class="hotel-rating">&#9733; 4.4 / 5 &bull; Syariah</span>
+            </div>
+            <span class="hotel-price">Rp 321.584<small>/malam</small></span>
+          </div>
+          <p class="hotel-address"><strong>Alamat:</strong> Jl. Yos Sudarso, Pondok Tinggi, Kota Sungai Penuh, Jambi</p>
+          <ul class="hotel-facilities">
+            <li>AC &amp; TV layar datar</li>
+            <li>WiFi gratis &amp; meja kerja</li>
+            <li>Sarapan halal / prasmanan</li>
+            <li>Pemandangan pegunungan</li>
+          </ul>
+          <p class="hotel-note">Info Penting: Berjarak ±8 km dari Bandara Depati Parbo, kamar tersedia tipe Superior hingga Executive Suite.</p>
+          <button class="btn btn-sm btn-outline-dark" data-pilih-hotel="321584">
+            Pilih Hotel Ini
+          </button>
+        </article>
+
+        <!-- Hotel 2 -->
+        <article class="hotel-card">
+          <div class="hotel-top">
+            <div>
+              <h3>Arafah Hotel</h3>
+              <span class="hotel-rating">&#9733; 5.0 / 5 &bull; Pusat Kota</span>
+            </div>
+            <span class="hotel-price">Rp 211.899<small>/malam</small></span>
+          </div>
+          <p class="hotel-address"><strong>Alamat:</strong> Pusat Kota Sungai Penuh, Kerinci (±5 menit ke Lapangan Merdeka)</p>
+          <ul class="hotel-facilities">
+            <li>Shower &amp; air mineral</li>
+            <li>TV &amp; meja kerja</li>
+            <li>WiFi &amp; area parkir</li>
+            <li>Resepsionis 24 jam</li>
+          </ul>
+          <p class="hotel-note">Info Penting: Sekitar 9 km dari Bandara Depati Parbo dan dikelilingi pusat kuliner lokal Sungai Penuh.</p>
+          <button class="btn btn-sm btn-outline-dark" data-pilih-hotel="211899">
+            Pilih Hotel Ini
+          </button>
+        </article>
+
+        <!-- Hotel 3 -->
+        <article class="hotel-card">
+          <div class="hotel-top">
+            <div>
+              <h3>Penginapan Dzaky Sungai Penuh</h3>
+              <span class="hotel-rating">&#9733; 4.5 / 5 &bull; Syariah</span>
+            </div>
+            <span class="hotel-price">Rp 228.515<small>/malam</small></span>
+          </div>
+          <p class="hotel-address"><strong>Alamat:</strong> Jl. Muradi, Koto Lolo, Kota Sungai Penuh, Jambi</p>
+          <ul class="hotel-facilities">
+            <li>Hotspot WiFi</li>
+            <li>Parkir luas &amp; aman</li>
+            <li>Pemandangan sawah &amp; gunung</li>
+            <li>Cocok untuk keluarga</li>
+          </ul>
+          <p class="hotel-note">Info Penting: Terletak di akses jalan utama Kota Sungai Penuh dengan bangunan modern (sejak 2019).</p>
+          <button class="btn btn-sm btn-outline-dark" data-pilih-hotel="228515">
+            Pilih Hotel Ini
+          </button>
+        </article>
+
+        <!-- Hotel 4 -->
+        <article class="hotel-card">
+          <div class="hotel-top">
+            <div>
+              <h3>Hotel Dheadita Syariah</h3>
+              <span class="hotel-rating">&#9733; 4.1 / 5 &bull; Ekonomis</span>
+            </div>
+            <span class="hotel-price">Rp 141.018<small>/malam</small></span>
+          </div>
+          <p class="hotel-address"><strong>Alamat:</strong> Jl. Arif Rahman Hakim No. 34, Sungai Penuh, Kerinci, Jambi</p>
+          <ul class="hotel-facilities">
+            <li>Kamar non-smoking</li>
+            <li>LED-TV &amp; WiFi gratis</li>
+            <li>Perlengkapan mandi &amp; air mineral</li>
+            <li>Resepsionis 24 jam &amp; parkir</li>
+          </ul>
+          <p class="hotel-note">Info Penting: Properti Syariah berjarak ±1,3 km dari kawasan Taman Nasional Kerinci Seblat.</p>
+          <button class="btn btn-sm btn-outline-dark" data-pilih-hotel="141018">
+            Pilih Hotel Ini
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian 5: Transaksi Wisatawan -->
+  <section id="transaksi" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pemesanan Online</span>
+        <h2>Transaksi Paket Wisata &amp; Hotel</h2>
+        <p>Lengkapi formulir di bawah ini untuk memesan perjalanan wisata dan akomodasi Anda di Kerinci.</p>
+      </div>
+
+      <div class="transaksi-layout">
+        <form id="bookingForm" class="booking-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="namaLengkap">Nama Lengkap Wisatawan</label>
+              <input type="text" id="namaLengkap" placeholder="Contoh: Anggrillya Salwa Irawan" required>
+            </div>
+            <div class="form-group">
+              <label for="emailWisatawan">Email</label>
+              <input type="email" id="emailWisatawan" placeholder="nama@email.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="noHp">Nomor WhatsApp / Telepon</label>
+              <input type="tel" id="noHp" placeholder="0812xxxxxxxx" required>
+            </div>
+            <div class="form-group">
+              <label for="tanggalKunjungan">Tanggal Kunjungan</label>
+              <input type="date" id="tanggalKunjungan" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pilihWisataSelect">Paket Destinasi Wisata</label>
+              <select id="pilihWisataSelect">
+                <option value="0" data-name="Tidak Memilih Paket Wisata">Hanya Menginap (Tanpa Paket Wisata) — Rp 0</option>
+                <option value="350000" data-name="Gunung Kerinci & Kebun Teh Kayu Aro" selected>Gunung Kerinci &amp; Kebun Teh Kayu Aro — Rp 350.000/org</option>
+                <option value="150000" data-name="Danau Kaco (Trekking & Pemandu)">Danau Kaco (Trekking &amp; Pemandu) — Rp 150.000/org</option>
+                <option value="100000" data-name="Air Terjun Telun Berasap">Air Terjun Telun Berasap — Rp 100.000/org</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pilihHotelSelect">Pilihan Hotel</label>
+              <select id="pilihHotelSelect">
+                <option value="0" data-name="Tanpa Hotel">Tanpa Menginap di Hotel — Rp 0</option>
+                <option value="321584" data-name="Grand Kerinci Hotel" selected>Grand Kerinci Hotel — Rp 321.584/malam</option>
+                <option value="211899" data-name="Arafah Hotel">Arafah Hotel — Rp 211.899/malam</option>
+                <option value="228515" data-name="Penginapan Dzaky Sungai Penuh">Penginapan Dzaky Sungai Penuh — Rp 228.515/malam</option>
+                <option value="141018" data-name="Hotel Dheadita Syariah">Hotel Dheadita Syariah — Rp 141.018/malam</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="jumlahOrang">Jumlah Wisatawan (Orang)</label>
+              <input type="number" id="jumlahOrang" min="1" max="50" value="2" required>
+              <small class="hint">Diskon rombongan 5% otomatis untuk &ge; 4 orang.</small>
+            </div>
+            <div class="form-group">
+              <label for="jumlahMalam">Durasi Menginap (Malam)</label>
+              <input type="number" id="jumlahMalam" min="0" max="30" value="2" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="metodeBayar">Metode Pembayaran</label>
+            <select id="metodeBayar">
+              <option value="Transfer Bank (BCA / Mandiri)">Transfer Bank (BCA / Mandiri)</option>
+              <option value="QRIS (Scan Instan)">QRIS (Scan Instan)</option>
+              <option value="Virtual Account">Virtual Account</option>
+            </select>
+          </div>
+
+          <div id="formError" class="form-error" role="alert" hidden></div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            Proses Transaksi Sekarang
+          </button>
+        </form>
+
+        <!-- Ringkasan Biaya Real-time & Riwayat -->
+        <aside class="summary-panel">
+          <div class="summary-card">
+            <h3>Rincian Biaya Perjalanan</h3>
+            <div class="summary-line">
+              <span>Paket Wisata (<span id="sumOrang">2</span> org)</span>
+              <strong id="sumBiayaWisata">Rp 700.000</strong>
+            </div>
+            <div class="summary-line">
+              <span>Penginapan (<span id="sumMalam">2</span> malam)</span>
+              <strong id="sumBiayaHotel">Rp 643.168</strong>
+            </div>
+            <div class="summary-line discount-line" id="rowDiskon" hidden>
+              <span>Diskon Rombongan (5%)</span>
+              <strong id="sumDiskon">- Rp 0</strong>
+            </div>
+            <div class="summary-line">
+              <span>Biaya Layanan (2%)</span>
+              <strong id="sumLayanan">Rp 26.863</strong>
+            </div>
+            <hr class="divider">
+            <div class="summary-total">
+              <span>Total Pembayaran</span>
+              <strong id="sumTotal">Rp 1.370.031</strong>
+            </div>
+          </div>
+
+          <div class="history-card">
+            <h3>Riwayat Transaksi Sesi Ini</h3>
+            <div id="riwayatList" class="history-empty">
+              Belum ada transaksi yang diproses.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Indonesian Tourism — Pesona Kerinci</strong>
+        <p>Disusun oleh <strong>Anggrillya Salwa Irawan</strong> &bull; NIM <strong>241011401975</strong> (Tugas Mandiri)</p>
+      </div>
+      <div class="footer-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#budaya">Budaya</a>
+        <a href="#wisata">Wisata</a>
+        <a href="#hotel">Hotel</a>
+        <a href="#transaksi">Transaksi</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Struk Transaksi -->
+  <div id="receiptModal" class="modal-backdrop" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+      <button class="modal-close" id="closeModalBtn" aria-label="Tutup struk">&times;</button>
+      <div class="receipt-badge">Transaksi Berhasil</div>
+      <h3 id="receiptTitle">Bukti Pemesanan Wisata Kerinci</h3>
+      <div id="receiptContent" class="receipt-details"></div>
+      <button class="btn btn-primary btn-block" id="okModalBtn">Selesai</button>
+    </div>
+  </div>
+</body>
+</html>
